@@ -1,0 +1,23 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 20px;
+}
+.border {
+    border: 1px dotted blue;
+}
+.prfl-pic {
+    width: 150px;
+}
+.card {
+    color: rgb(9, 28, 43);
+    border-bottom: 10px solid rgb(255, 122, 255);
+    background-color: rgb(100, 172, 255);
+    width: 450px;
+    margin: 0px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+article {
+    text-align: center;
+}
